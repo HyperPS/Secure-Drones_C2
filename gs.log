@@ -1,0 +1,723 @@
+[GS 2025-12-15 09:53:54] GS KEM keys missing or incomplete - generating new keypair
+[GS 2025-12-15 09:53:54] Saved new GS KEM keypair to /home/kali/Desktop/Secure-transport/keys
+[GS 2025-12-15 09:53:54] GS signature keys missing - generating fresh keypair
+[GS 2025-12-15 09:53:54] Saved new GS signature keypair to /home/kali/Desktop/Secure-transport/keys
+[GS 2025-12-15 09:53:54] GS listening on 127.0.0.1:0
+[GS 2025-12-15 09:53:54] Accept loop started
+[GS 2025-12-15 09:53:54] Incoming connection from 127.0.0.1:42238
+[GS 2025-12-15 09:53:54] Handshake from drone=DRONE-001 peer=127.0.0.1:42238
+[GS 2025-12-15 09:53:54] Invalid drone signature from DRONE-001 -> rotate and reject
+[GS 2025-12-15 09:53:54] Rotating GS keys: invalid_drone_sig
+[GS 2025-12-15 09:53:54] Key rotation complete - backups in /home/kali/Desktop/Secure-transport/keys/backups
+[GS 2025-12-15 09:56:01] Connection closed by drone DRONE-001
+[GS 2025-12-15 09:56:01] Session removed for DRONE-001
+[GS 2025-12-15 09:56:06] Incoming connection from 10.19.61.11:60384
+[GS 2025-12-15 09:56:06] Handshake from drone=DRONE-001 peer=10.19.61.11:60384
+[GS 2025-12-15 09:56:06] Session established with DRONE-001 sid=c67475be
+[GS 2025-12-15 09:56:21] Connection closed by drone DRONE-001
+[GS 2025-12-15 09:56:21] Session removed for DRONE-001
+[GS 2025-12-15 09:56:26] Incoming connection from 10.19.61.11:53842
+[GS 2025-12-15 09:56:26] Handshake from drone=DRONE-001 peer=10.19.61.11:53842
+[GS 2025-12-15 09:56:26] Session established with DRONE-001 sid=d84859ac
+[GS 2025-12-15 10:46:31] Shutting down
+[GS 2025-12-15 10:46:31] Exiting
+[GS 2025-12-15 10:46:33] GS listening on 0.0.0.0:5005
+[GS 2025-12-15 10:46:36] Handshake from drone=DRONE-001 peer=10.19.61.11:46444
+[GS 2025-12-15 10:46:36] Handshake error: 'KeyEncapsulation' object has no attribute 'secret_key'
+[GS 2025-12-15 10:46:41] Handshake from drone=DRONE-001 peer=10.19.61.11:46460
+[GS 2025-12-15 10:46:41] Handshake error: 'KeyEncapsulation' object has no attribute 'secret_key'
+[GS 2025-12-15 10:46:47] Handshake from drone=DRONE-001 peer=10.19.61.11:59706
+[GS 2025-12-15 10:46:47] Handshake error: 'KeyEncapsulation' object has no attribute 'secret_key'
+[GS 2025-12-15 10:46:53] Handshake from drone=DRONE-001 peer=10.19.61.11:59714
+[GS 2025-12-15 10:46:53] Handshake error: 'KeyEncapsulation' object has no attribute 'secret_key'
+[GS 2025-12-15 10:47:00] Handshake from drone=DRONE-001 peer=10.19.61.11:48204
+[GS 2025-12-15 10:47:00] Handshake error: 'KeyEncapsulation' object has no attribute 'secret_key'
+[GS 2025-12-15 10:51:16] Handshake from drone=DRONE-001 peer=10.19.61.11:51240
+[GS 2025-12-15 10:51:16] Handshake error: 'KeyEncapsulation' object has no attribute 'secret_key'
+[GS 2025-12-15 10:51:21] Handshake from drone=DRONE-001 peer=10.19.61.11:51248
+[GS 2025-12-15 10:51:21] Handshake error: 'KeyEncapsulation' object has no attribute 'secret_key'
+[GS 2025-12-15 10:51:26] Handshake from drone=DRONE-001 peer=10.19.61.11:49666
+[GS 2025-12-15 10:51:26] Handshake error: 'KeyEncapsulation' object has no attribute 'secret_key'
+[GS 2025-12-15 10:53:32] GS shutdown
+[GS 2025-12-15 10:53:33] liboqs binding does NOT support importing KEM private keys. Backing up & generating in-memory keypair.
+[GS 2025-12-15 10:53:33] Backed up old KEM keys and generated new in-memory KEM pair (public changed)
+[GS 2025-12-15 10:53:33] liboqs binding does NOT support importing Signature private keys. Backing up & generating in-memory signature keypair.
+[GS 2025-12-15 10:53:33] Backed up old Signature keys and generated new in-memory signature pair (public changed)
+[GS 2025-12-15 10:53:33] GS listening on 0.0.0.0:5005
+[GS 2025-12-15 10:53:33] Accept loop started
+[GS 2025-12-15 10:54:00] Incoming connection from 10.19.61.11:48586
+[GS 2025-12-15 10:54:00] Handshake from drone=DRONE-001 peer=10.19.61.11:48586
+[GS 2025-12-15 10:54:00] Session established with DRONE-001 sid=a34c6937
+[GS 2025-12-15 10:55:06] Connection closed by drone DRONE-001
+[GS 2025-12-15 10:55:06] Session removed for DRONE-001
+[GS 2025-12-15 10:55:11] Incoming connection from 10.19.61.11:38088
+[GS 2025-12-15 10:55:11] Handshake from drone=DRONE-001 peer=10.19.61.11:38088
+[GS 2025-12-15 10:55:11] Session established with DRONE-001 sid=947bf458
+[GS 2025-12-15 10:59:06] Connection closed by drone DRONE-001
+[GS 2025-12-15 10:59:06] Session removed for DRONE-001
+[GS 2025-12-15 10:59:11] Incoming connection from 10.19.61.11:35862
+[GS 2025-12-15 10:59:11] Handshake from drone=DRONE-001 peer=10.19.61.11:35862
+[GS 2025-12-15 10:59:11] Session established with DRONE-001 sid=24a06704
+[GS 2025-12-15 11:01:10] Connection closed by drone DRONE-001
+[GS 2025-12-15 11:01:10] Session removed for DRONE-001
+[GS 2025-12-15 11:08:32] Server shutting down by operator
+[GS 2025-12-15 11:08:32] Shutting down
+[GS 2025-12-15 11:08:32] Exiting
+[GS 2025-12-15 11:09:44] liboqs binding does NOT support importing KEM private keys. Backing up & generating new in-memory KEM pair.
+[GS 2025-12-15 11:09:44] Backed up old KEM keys and generated new in-memory KEM pair (public changed)
+[GS 2025-12-15 11:09:44] liboqs binding does NOT support importing Signature private keys. Backing up & generating new in-memory signature keypair.
+[GS 2025-12-15 11:09:44] Backed up old Signature keys and generated new in-memory signature pair (public changed)
+[GS 2025-12-15 11:09:44] GS listening on 0.0.0.0:5005
+[GS 2025-12-15 11:09:44] Accept loop started
+[GS 2025-12-15 11:10:24] Incoming connection from 10.19.61.11:50486
+[GS 2025-12-15 11:10:24] Handshake from drone=DRONE-001 peer=10.19.61.11:50486
+[GS 2025-12-15 11:10:24] Session established with DRONE-001 sid=2cf9694b
+[GS 2025-12-15 11:10:24] Pushed rotation package to DRONE-001 sid=2cf9694b
+[GS 2025-12-15 11:10:24] Connection closed by drone DRONE-001
+[GS 2025-12-15 11:10:24] Session removed for DRONE-001
+[GS 2025-12-15 11:10:29] Incoming connection from 10.19.61.11:50498
+[GS 2025-12-15 11:10:29] Handshake from drone=DRONE-001 peer=10.19.61.11:50498
+[GS 2025-12-15 11:10:29] Session established with DRONE-001 sid=1c393db8
+[GS 2025-12-15 11:10:29] Pushed rotation package to DRONE-001 sid=1c393db8
+[GS 2025-12-15 11:10:29] Connection closed by drone DRONE-001
+[GS 2025-12-15 11:10:29] Session removed for DRONE-001
+[GS 2025-12-15 11:10:34] Incoming connection from 10.19.61.11:42538
+[GS 2025-12-15 11:10:34] Handshake from drone=DRONE-001 peer=10.19.61.11:42538
+[GS 2025-12-15 11:10:34] Session established with DRONE-001 sid=65606ed3
+[GS 2025-12-15 11:10:34] Pushed rotation package to DRONE-001 sid=65606ed3
+[GS 2025-12-15 11:10:34] Connection closed by drone DRONE-001
+[GS 2025-12-15 11:10:34] Session removed for DRONE-001
+[GS 2025-12-15 11:10:39] Incoming connection from 10.19.61.11:42544
+[GS 2025-12-15 11:10:39] Handshake from drone=DRONE-001 peer=10.19.61.11:42544
+[GS 2025-12-15 11:10:39] Session established with DRONE-001 sid=e50f8d65
+[GS 2025-12-15 11:10:39] Pushed rotation package to DRONE-001 sid=e50f8d65
+[GS 2025-12-15 11:10:39] Connection closed by drone DRONE-001
+[GS 2025-12-15 11:10:39] Session removed for DRONE-001
+[GS 2025-12-15 11:10:45] Incoming connection from 10.19.61.11:35772
+[GS 2025-12-15 11:10:45] Handshake from drone=DRONE-001 peer=10.19.61.11:35772
+[GS 2025-12-15 11:10:45] Session established with DRONE-001 sid=12452986
+[GS 2025-12-15 11:10:45] Pushed rotation package to DRONE-001 sid=12452986
+[GS 2025-12-15 11:10:45] Connection closed by drone DRONE-001
+[GS 2025-12-15 11:10:45] Session removed for DRONE-001
+[GS 2025-12-15 11:10:50] Incoming connection from 10.19.61.11:35778
+[GS 2025-12-15 11:10:50] Handshake from drone=DRONE-001 peer=10.19.61.11:35778
+[GS 2025-12-15 11:10:50] Session established with DRONE-001 sid=f9d8c44e
+[GS 2025-12-15 11:10:50] Pushed rotation package to DRONE-001 sid=f9d8c44e
+[GS 2025-12-15 11:10:50] Connection closed by drone DRONE-001
+[GS 2025-12-15 11:10:50] Session removed for DRONE-001
+[GS 2025-12-15 11:10:55] Incoming connection from 10.19.61.11:34810
+[GS 2025-12-15 11:10:55] Handshake from drone=DRONE-001 peer=10.19.61.11:34810
+[GS 2025-12-15 11:10:55] Session established with DRONE-001 sid=b4ecc8db
+[GS 2025-12-15 11:10:55] Pushed rotation package to DRONE-001 sid=b4ecc8db
+[GS 2025-12-15 11:10:55] Connection closed by drone DRONE-001
+[GS 2025-12-15 11:10:55] Session removed for DRONE-001
+[GS 2025-12-15 11:11:01] Incoming connection from 10.19.61.11:34818
+[GS 2025-12-15 11:11:01] Handshake from drone=DRONE-001 peer=10.19.61.11:34818
+[GS 2025-12-15 11:11:01] Session established with DRONE-001 sid=16ace888
+[GS 2025-12-15 11:11:01] Pushed rotation package to DRONE-001 sid=16ace888
+[GS 2025-12-15 11:11:01] Connection closed by drone DRONE-001
+[GS 2025-12-15 11:11:01] Session removed for DRONE-001
+[GS 2025-12-15 11:11:06] Incoming connection from 10.19.61.11:39714
+[GS 2025-12-15 11:11:06] Handshake from drone=DRONE-001 peer=10.19.61.11:39714
+[GS 2025-12-15 11:11:06] Session established with DRONE-001 sid=3622f2be
+[GS 2025-12-15 11:11:06] Pushed rotation package to DRONE-001 sid=3622f2be
+[GS 2025-12-15 11:11:06] Connection closed by drone DRONE-001
+[GS 2025-12-15 11:11:06] Session removed for DRONE-001
+[GS 2025-12-15 11:11:11] Incoming connection from 10.19.61.11:39718
+[GS 2025-12-15 11:11:11] Handshake from drone=DRONE-001 peer=10.19.61.11:39718
+[GS 2025-12-15 11:11:11] Session established with DRONE-001 sid=8e24f81e
+[GS 2025-12-15 11:11:11] Pushed rotation package to DRONE-001 sid=8e24f81e
+[GS 2025-12-15 11:11:11] Connection closed by drone DRONE-001
+[GS 2025-12-15 11:11:11] Session removed for DRONE-001
+[GS 2025-12-15 11:11:17] Incoming connection from 10.19.61.11:32810
+[GS 2025-12-15 11:11:17] Handshake from drone=DRONE-001 peer=10.19.61.11:32810
+[GS 2025-12-15 11:11:17] Session established with DRONE-001 sid=7898e045
+[GS 2025-12-15 11:11:17] Pushed rotation package to DRONE-001 sid=7898e045
+[GS 2025-12-15 11:11:17] Connection closed by drone DRONE-001
+[GS 2025-12-15 11:11:17] Session removed for DRONE-001
+[GS 2025-12-15 11:11:22] Incoming connection from 10.19.61.11:33232
+[GS 2025-12-15 11:11:22] Handshake from drone=DRONE-001 peer=10.19.61.11:33232
+[GS 2025-12-15 11:11:22] Session established with DRONE-001 sid=2606f97d
+[GS 2025-12-15 11:11:22] Pushed rotation package to DRONE-001 sid=2606f97d
+[GS 2025-12-15 11:11:22] Connection closed by drone DRONE-001
+[GS 2025-12-15 11:11:22] Session removed for DRONE-001
+[GS 2025-12-15 11:11:27] Incoming connection from 10.19.61.11:33244
+[GS 2025-12-15 11:11:27] Handshake from drone=DRONE-001 peer=10.19.61.11:33244
+[GS 2025-12-15 11:11:27] Session established with DRONE-001 sid=07e6d8f8
+[GS 2025-12-15 11:11:27] Pushed rotation package to DRONE-001 sid=07e6d8f8
+[GS 2025-12-15 11:11:27] Connection closed by drone DRONE-001
+[GS 2025-12-15 11:11:27] Session removed for DRONE-001
+[GS 2025-12-15 11:11:32] Incoming connection from 10.19.61.11:33646
+[GS 2025-12-15 11:11:32] Handshake from drone=DRONE-001 peer=10.19.61.11:33646
+[GS 2025-12-15 11:11:32] Session established with DRONE-001 sid=149920fe
+[GS 2025-12-15 11:11:32] Pushed rotation package to DRONE-001 sid=149920fe
+[GS 2025-12-15 11:11:32] Connection closed by drone DRONE-001
+[GS 2025-12-15 11:11:32] Session removed for DRONE-001
+[GS 2025-12-15 11:11:37] Incoming connection from 10.19.61.11:33652
+[GS 2025-12-15 11:11:37] Handshake from drone=DRONE-001 peer=10.19.61.11:33652
+[GS 2025-12-15 11:11:37] Session established with DRONE-001 sid=d5812722
+[GS 2025-12-15 11:11:37] Pushed rotation package to DRONE-001 sid=d5812722
+[GS 2025-12-15 11:11:37] Connection closed by drone DRONE-001
+[GS 2025-12-15 11:11:37] Session removed for DRONE-001
+[GS 2025-12-15 11:11:42] Incoming connection from 10.19.61.11:48516
+[GS 2025-12-15 11:11:42] Handshake from drone=DRONE-001 peer=10.19.61.11:48516
+[GS 2025-12-15 11:11:42] Session established with DRONE-001 sid=f1763e57
+[GS 2025-12-15 11:11:42] Pushed rotation package to DRONE-001 sid=f1763e57
+[GS 2025-12-15 11:11:42] Connection closed by drone DRONE-001
+[GS 2025-12-15 11:11:42] Session removed for DRONE-001
+[GS 2025-12-15 11:11:47] Incoming connection from 10.19.61.11:48518
+[GS 2025-12-15 11:11:47] Handshake from drone=DRONE-001 peer=10.19.61.11:48518
+[GS 2025-12-15 11:11:47] Session established with DRONE-001 sid=8f33f659
+[GS 2025-12-15 11:11:47] Pushed rotation package to DRONE-001 sid=8f33f659
+[GS 2025-12-15 11:11:48] Connection closed by drone DRONE-001
+[GS 2025-12-15 11:11:48] Session removed for DRONE-001
+[GS 2025-12-15 11:11:52] Incoming connection from 10.19.61.11:44480
+[GS 2025-12-15 11:11:52] Handshake from drone=DRONE-001 peer=10.19.61.11:44480
+[GS 2025-12-15 11:11:52] Session established with DRONE-001 sid=b880dd06
+[GS 2025-12-15 11:11:52] Pushed rotation package to DRONE-001 sid=b880dd06
+[GS 2025-12-15 11:11:53] Connection closed by drone DRONE-001
+[GS 2025-12-15 11:11:53] Session removed for DRONE-001
+[GS 2025-12-15 11:11:58] Incoming connection from 10.19.61.11:44482
+[GS 2025-12-15 11:11:58] Handshake from drone=DRONE-001 peer=10.19.61.11:44482
+[GS 2025-12-15 11:11:58] Session established with DRONE-001 sid=b46500d9
+[GS 2025-12-15 11:11:58] Pushed rotation package to DRONE-001 sid=b46500d9
+[GS 2025-12-15 11:11:58] Connection closed by drone DRONE-001
+[GS 2025-12-15 11:11:58] Session removed for DRONE-001
+[GS 2025-12-15 11:12:03] Incoming connection from 10.19.61.11:58992
+[GS 2025-12-15 11:12:03] Handshake from drone=DRONE-001 peer=10.19.61.11:58992
+[GS 2025-12-15 11:12:03] Session established with DRONE-001 sid=344ec43c
+[GS 2025-12-15 11:12:03] Pushed rotation package to DRONE-001 sid=344ec43c
+[GS 2025-12-15 11:12:03] Connection closed by drone DRONE-001
+[GS 2025-12-15 11:12:03] Session removed for DRONE-001
+[GS 2025-12-15 11:12:11] Incoming connection from 10.19.61.11:58994
+[GS 2025-12-15 11:12:11] Handshake from drone=DRONE-001 peer=10.19.61.11:58994
+[GS 2025-12-15 11:12:11] Session established with DRONE-001 sid=db3b4964
+[GS 2025-12-15 11:12:11] Pushed rotation package to DRONE-001 sid=db3b4964
+[GS 2025-12-15 13:11:08] Incoming connection from 10.19.61.11:55218
+[GS 2025-12-15 13:11:09] Handshake/conn error 10.19.61.11:55218: socket closed
+[GS 2025-12-15 13:11:35] Incoming connection from 10.19.61.11:43948
+[GS 2025-12-15 13:11:35] Handshake/conn error 10.19.61.11:43948: socket closed
+[GS 2025-12-15 13:15:36] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:15:36] Session removed for DRONE-001
+[GS 2025-12-15 13:16:04] Incoming connection from 10.19.61.11:57774
+[GS 2025-12-15 13:16:04] Handshake from drone=DRONE-001 peer=10.19.61.11:57774
+[GS 2025-12-15 13:16:04] Session established with DRONE-001 sid=a0b1acd4
+[GS 2025-12-15 13:16:04] Pushed rotation package to DRONE-001 sid=a0b1acd4
+[GS 2025-12-15 13:18:07] Rotating GS keys: manual
+[GS 2025-12-15 13:18:07] Key rotation complete - backups in /home/kali/Desktop/Secure-transport/keys/backups
+[GS 2025-12-15 13:18:07] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:18:12] Incoming connection from 10.19.61.11:33928
+[GS 2025-12-15 13:18:12] Handshake from drone=DRONE-001 peer=10.19.61.11:33928
+[GS 2025-12-15 13:18:12] Session established with DRONE-001 sid=e7ab2e97
+[GS 2025-12-15 13:18:12] Pushed rotation package to DRONE-001 sid=e7ab2e97
+[GS 2025-12-15 13:18:56] Rotating GS keys: manual
+[GS 2025-12-15 13:18:56] Key rotation complete - backups in /home/kali/Desktop/Secure-transport/keys/backups
+[GS 2025-12-15 13:18:56] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:19:04] Incoming connection from 10.19.61.11:45060
+[GS 2025-12-15 13:19:04] Handshake from drone=DRONE-001 peer=10.19.61.11:45060
+[GS 2025-12-15 13:19:04] Session established with DRONE-001 sid=ce2783de
+[GS 2025-12-15 13:19:04] Pushed rotation package to DRONE-001 sid=ce2783de
+[GS 2025-12-15 13:20:32] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:20:32] Session removed for DRONE-001
+[GS 2025-12-15 13:20:43] Incoming connection from 10.19.61.11:39960
+[GS 2025-12-15 13:20:43] Handshake from drone=DRONE-001 peer=10.19.61.11:39960
+[GS 2025-12-15 13:20:43] Session established with DRONE-001 sid=de4342c0
+[GS 2025-12-15 13:20:43] Pushed rotation package to DRONE-001 sid=de4342c0
+[GS 2025-12-15 13:20:43] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:20:43] Session removed for DRONE-001
+[GS 2025-12-15 13:20:48] Incoming connection from 10.19.61.11:39976
+[GS 2025-12-15 13:20:48] Handshake from drone=DRONE-001 peer=10.19.61.11:39976
+[GS 2025-12-15 13:20:48] Session established with DRONE-001 sid=8fcdf926
+[GS 2025-12-15 13:20:48] Pushed rotation package to DRONE-001 sid=8fcdf926
+[GS 2025-12-15 13:20:48] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:20:48] Session removed for DRONE-001
+[GS 2025-12-15 13:20:53] Incoming connection from 10.19.61.11:34426
+[GS 2025-12-15 13:20:53] Handshake from drone=DRONE-001 peer=10.19.61.11:34426
+[GS 2025-12-15 13:20:53] Session established with DRONE-001 sid=a3afb832
+[GS 2025-12-15 13:20:53] Pushed rotation package to DRONE-001 sid=a3afb832
+[GS 2025-12-15 13:20:53] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:20:53] Session removed for DRONE-001
+[GS 2025-12-15 13:20:58] Incoming connection from 10.19.61.11:34438
+[GS 2025-12-15 13:20:58] Handshake from drone=DRONE-001 peer=10.19.61.11:34438
+[GS 2025-12-15 13:20:58] Session established with DRONE-001 sid=d2b53a10
+[GS 2025-12-15 13:20:58] Pushed rotation package to DRONE-001 sid=d2b53a10
+[GS 2025-12-15 13:20:58] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:20:58] Session removed for DRONE-001
+[GS 2025-12-15 13:21:03] Incoming connection from 10.19.61.11:56004
+[GS 2025-12-15 13:21:03] Handshake from drone=DRONE-001 peer=10.19.61.11:56004
+[GS 2025-12-15 13:21:03] Session established with DRONE-001 sid=899bfb92
+[GS 2025-12-15 13:21:03] Pushed rotation package to DRONE-001 sid=899bfb92
+[GS 2025-12-15 13:21:03] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:21:03] Session removed for DRONE-001
+[GS 2025-12-15 13:21:05] Server shutting down by operator
+[GS 2025-12-15 13:21:05] Shutting down
+[GS 2025-12-15 13:21:05] Exiting
+[GS 2025-12-15 13:21:07] liboqs binding does NOT support importing KEM private keys. Backing up & generating new in-memory KEM pair.
+[GS 2025-12-15 13:21:07] Backed up old KEM keys and generated new in-memory KEM pair (public changed)
+[GS 2025-12-15 13:21:07] liboqs binding does NOT support importing Signature private keys. Backing up & generating new in-memory signature keypair.
+[GS 2025-12-15 13:21:07] Backed up old Signature keys and generated new in-memory signature pair (public changed)
+[GS 2025-12-15 13:21:07] GS listening on 0.0.0.0:5005
+[GS 2025-12-15 13:21:07] Accept loop started
+[GS 2025-12-15 13:21:11] Incoming connection from 10.19.61.11:56014
+[GS 2025-12-15 13:21:11] Handshake from drone=DRONE-001 peer=10.19.61.11:56014
+[GS 2025-12-15 13:21:11] Session established with DRONE-001 sid=52b86cf9
+[GS 2025-12-15 13:21:11] Pushed rotation package to DRONE-001 sid=52b86cf9
+[GS 2025-12-15 13:21:11] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:21:11] Session removed for DRONE-001
+[GS 2025-12-15 13:21:17] Incoming connection from 10.19.61.11:37276
+[GS 2025-12-15 13:21:17] Handshake from drone=DRONE-001 peer=10.19.61.11:37276
+[GS 2025-12-15 13:21:17] Session established with DRONE-001 sid=8b67c8ff
+[GS 2025-12-15 13:21:17] Pushed rotation package to DRONE-001 sid=8b67c8ff
+[GS 2025-12-15 13:21:17] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:21:17] Session removed for DRONE-001
+[GS 2025-12-15 13:21:23] Incoming connection from 10.19.61.11:37732
+[GS 2025-12-15 13:21:23] Handshake from drone=DRONE-001 peer=10.19.61.11:37732
+[GS 2025-12-15 13:21:23] Session established with DRONE-001 sid=9540113d
+[GS 2025-12-15 13:21:23] Pushed rotation package to DRONE-001 sid=9540113d
+[GS 2025-12-15 13:21:23] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:21:23] Session removed for DRONE-001
+[GS 2025-12-15 13:21:28] Incoming connection from 10.19.61.11:37738
+[GS 2025-12-15 13:21:28] Handshake from drone=DRONE-001 peer=10.19.61.11:37738
+[GS 2025-12-15 13:21:28] Session established with DRONE-001 sid=e65ccae6
+[GS 2025-12-15 13:21:28] Pushed rotation package to DRONE-001 sid=e65ccae6
+[GS 2025-12-15 13:21:28] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:21:28] Session removed for DRONE-001
+[GS 2025-12-15 13:21:33] Incoming connection from 10.19.61.11:40296
+[GS 2025-12-15 13:21:33] Handshake from drone=DRONE-001 peer=10.19.61.11:40296
+[GS 2025-12-15 13:21:33] Session established with DRONE-001 sid=6061d590
+[GS 2025-12-15 13:21:33] Pushed rotation package to DRONE-001 sid=6061d590
+[GS 2025-12-15 13:21:33] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:21:33] Session removed for DRONE-001
+[GS 2025-12-15 13:21:44] Incoming connection from 10.19.61.11:60272
+[GS 2025-12-15 13:21:44] Handshake from drone=DRONE-001 peer=10.19.61.11:60272
+[GS 2025-12-15 13:21:44] Session established with DRONE-001 sid=6494c1c1
+[GS 2025-12-15 13:21:44] Pushed rotation package to DRONE-001 sid=6494c1c1
+[GS 2025-12-15 13:21:44] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:21:44] Session removed for DRONE-001
+[GS 2025-12-15 13:21:53] Server shutting down by operator
+[GS 2025-12-15 13:21:53] Shutting down
+[GS 2025-12-15 13:21:53] Exiting
+[GS 2025-12-15 13:22:13] liboqs binding does NOT support importing KEM private keys. Backing up & generating new in-memory KEM pair.
+[GS 2025-12-15 13:22:13] Backed up old KEM keys and generated new in-memory KEM pair (public changed)
+[GS 2025-12-15 13:22:13] liboqs binding does NOT support importing Signature private keys. Backing up & generating new in-memory signature keypair.
+[GS 2025-12-15 13:22:13] Backed up old Signature keys and generated new in-memory signature pair (public changed)
+[GS 2025-12-15 13:22:13] GS listening on 0.0.0.0:5005
+[GS 2025-12-15 13:22:13] Accept loop started
+[GS 2025-12-15 13:23:23] Incoming connection from 10.19.61.11:37740
+[GS 2025-12-15 13:23:24] Handshake from drone=DRONE-001 peer=10.19.61.11:37740
+[GS 2025-12-15 13:23:24] Session established with DRONE-001 sid=df6aad68
+[GS 2025-12-15 13:23:24] Pushed rotation package to DRONE-001 sid=df6aad68
+[GS 2025-12-15 13:23:24] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:23:24] Session removed for DRONE-001
+[GS 2025-12-15 13:23:30] Incoming connection from 10.19.61.11:37744
+[GS 2025-12-15 13:23:30] Handshake from drone=DRONE-001 peer=10.19.61.11:37744
+[GS 2025-12-15 13:23:30] Session established with DRONE-001 sid=a222fb9b
+[GS 2025-12-15 13:23:30] Pushed rotation package to DRONE-001 sid=a222fb9b
+[GS 2025-12-15 13:23:30] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:23:30] Session removed for DRONE-001
+[GS 2025-12-15 13:23:35] Incoming connection from 10.19.61.11:39718
+[GS 2025-12-15 13:23:35] Handshake from drone=DRONE-001 peer=10.19.61.11:39718
+[GS 2025-12-15 13:23:35] Session established with DRONE-001 sid=eddf0f34
+[GS 2025-12-15 13:23:35] Pushed rotation package to DRONE-001 sid=eddf0f34
+[GS 2025-12-15 13:23:35] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:23:35] Session removed for DRONE-001
+[GS 2025-12-15 13:23:40] Incoming connection from 10.19.61.11:39728
+[GS 2025-12-15 13:23:40] Handshake from drone=DRONE-001 peer=10.19.61.11:39728
+[GS 2025-12-15 13:23:40] Session established with DRONE-001 sid=ce7d2ed4
+[GS 2025-12-15 13:23:40] Pushed rotation package to DRONE-001 sid=ce7d2ed4
+[GS 2025-12-15 13:23:40] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:23:40] Session removed for DRONE-001
+[GS 2025-12-15 13:23:45] Incoming connection from 10.19.61.11:47342
+[GS 2025-12-15 13:23:45] Handshake from drone=DRONE-001 peer=10.19.61.11:47342
+[GS 2025-12-15 13:23:45] Session established with DRONE-001 sid=626647e0
+[GS 2025-12-15 13:23:45] Pushed rotation package to DRONE-001 sid=626647e0
+[GS 2025-12-15 13:23:45] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:23:45] Session removed for DRONE-001
+[GS 2025-12-15 13:23:48] Rotating GS keys: manual
+[GS 2025-12-15 13:23:48] Key rotation complete - backups in /home/kali/Desktop/Secure-transport/keys/backups
+[GS 2025-12-15 13:23:50] Incoming connection from 10.19.61.11:47350
+[GS 2025-12-15 13:23:50] Handshake from drone=DRONE-001 peer=10.19.61.11:47350
+[GS 2025-12-15 13:23:50] Session established with DRONE-001 sid=df4880b8
+[GS 2025-12-15 13:23:50] Pushed rotation package to DRONE-001 sid=df4880b8
+[GS 2025-12-15 13:23:50] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:23:50] Session removed for DRONE-001
+[GS 2025-12-15 13:23:56] Incoming connection from 10.19.61.11:48182
+[GS 2025-12-15 13:23:56] Handshake from drone=DRONE-001 peer=10.19.61.11:48182
+[GS 2025-12-15 13:23:56] Session established with DRONE-001 sid=9d33c429
+[GS 2025-12-15 13:23:56] Pushed rotation package to DRONE-001 sid=9d33c429
+[GS 2025-12-15 13:23:56] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:23:56] Session removed for DRONE-001
+[GS 2025-12-15 13:24:01] Incoming connection from 10.19.61.11:48188
+[GS 2025-12-15 13:24:01] Handshake from drone=DRONE-001 peer=10.19.61.11:48188
+[GS 2025-12-15 13:24:01] Session established with DRONE-001 sid=35967e57
+[GS 2025-12-15 13:24:01] Pushed rotation package to DRONE-001 sid=35967e57
+[GS 2025-12-15 13:24:01] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:24:01] Session removed for DRONE-001
+[GS 2025-12-15 13:24:07] Incoming connection from 10.19.61.11:59490
+[GS 2025-12-15 13:24:07] Handshake from drone=DRONE-001 peer=10.19.61.11:59490
+[GS 2025-12-15 13:24:07] Session established with DRONE-001 sid=7591d4a1
+[GS 2025-12-15 13:24:07] Pushed rotation package to DRONE-001 sid=7591d4a1
+[GS 2025-12-15 13:24:07] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:24:07] Session removed for DRONE-001
+[GS 2025-12-15 13:24:12] Incoming connection from 10.19.61.11:60320
+[GS 2025-12-15 13:24:12] Handshake from drone=DRONE-001 peer=10.19.61.11:60320
+[GS 2025-12-15 13:24:12] Session established with DRONE-001 sid=a9833462
+[GS 2025-12-15 13:24:12] Pushed rotation package to DRONE-001 sid=a9833462
+[GS 2025-12-15 13:24:12] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:24:12] Session removed for DRONE-001
+[GS 2025-12-15 13:24:17] Incoming connection from 10.19.61.11:60332
+[GS 2025-12-15 13:24:17] Handshake from drone=DRONE-001 peer=10.19.61.11:60332
+[GS 2025-12-15 13:24:17] Session established with DRONE-001 sid=0086297b
+[GS 2025-12-15 13:24:17] Pushed rotation package to DRONE-001 sid=0086297b
+[GS 2025-12-15 13:24:17] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:24:17] Session removed for DRONE-001
+[GS 2025-12-15 13:24:22] Incoming connection from 10.19.61.11:47680
+[GS 2025-12-15 13:24:22] Handshake from drone=DRONE-001 peer=10.19.61.11:47680
+[GS 2025-12-15 13:24:22] Session established with DRONE-001 sid=3e4a286a
+[GS 2025-12-15 13:24:22] Pushed rotation package to DRONE-001 sid=3e4a286a
+[GS 2025-12-15 13:24:22] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:24:22] Session removed for DRONE-001
+[GS 2025-12-15 13:24:27] Incoming connection from 10.19.61.11:47694
+[GS 2025-12-15 13:24:27] Handshake from drone=DRONE-001 peer=10.19.61.11:47694
+[GS 2025-12-15 13:24:27] Session established with DRONE-001 sid=38ad88b9
+[GS 2025-12-15 13:24:27] Pushed rotation package to DRONE-001 sid=38ad88b9
+[GS 2025-12-15 13:24:27] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:24:27] Session removed for DRONE-001
+[GS 2025-12-15 13:24:32] Incoming connection from 10.19.61.11:36070
+[GS 2025-12-15 13:24:32] Handshake from drone=DRONE-001 peer=10.19.61.11:36070
+[GS 2025-12-15 13:24:32] Session established with DRONE-001 sid=54e6d585
+[GS 2025-12-15 13:24:32] Pushed rotation package to DRONE-001 sid=54e6d585
+[GS 2025-12-15 13:24:32] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:24:32] Session removed for DRONE-001
+[GS 2025-12-15 13:24:37] Incoming connection from 10.19.61.11:36082
+[GS 2025-12-15 13:24:37] Handshake from drone=DRONE-001 peer=10.19.61.11:36082
+[GS 2025-12-15 13:24:37] Session established with DRONE-001 sid=4dfa37f8
+[GS 2025-12-15 13:24:37] Pushed rotation package to DRONE-001 sid=4dfa37f8
+[GS 2025-12-15 13:24:37] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:24:37] Session removed for DRONE-001
+[GS 2025-12-15 13:24:42] Incoming connection from 10.19.61.11:38006
+[GS 2025-12-15 13:24:42] Handshake from drone=DRONE-001 peer=10.19.61.11:38006
+[GS 2025-12-15 13:24:42] Session established with DRONE-001 sid=e7441564
+[GS 2025-12-15 13:24:42] Pushed rotation package to DRONE-001 sid=e7441564
+[GS 2025-12-15 13:24:42] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:24:42] Session removed for DRONE-001
+[GS 2025-12-15 13:24:47] Incoming connection from 10.19.61.11:38018
+[GS 2025-12-15 13:24:47] Handshake from drone=DRONE-001 peer=10.19.61.11:38018
+[GS 2025-12-15 13:24:47] Session established with DRONE-001 sid=3f3ba80f
+[GS 2025-12-15 13:24:47] Pushed rotation package to DRONE-001 sid=3f3ba80f
+[GS 2025-12-15 13:24:47] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:24:47] Session removed for DRONE-001
+[GS 2025-12-15 13:24:52] Incoming connection from 10.19.61.11:51028
+[GS 2025-12-15 13:24:52] Handshake from drone=DRONE-001 peer=10.19.61.11:51028
+[GS 2025-12-15 13:24:52] Session established with DRONE-001 sid=929cea5a
+[GS 2025-12-15 13:24:52] Pushed rotation package to DRONE-001 sid=929cea5a
+[GS 2025-12-15 13:24:52] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:24:52] Session removed for DRONE-001
+[GS 2025-12-15 13:24:57] Incoming connection from 10.19.61.11:51034
+[GS 2025-12-15 13:24:58] Handshake from drone=DRONE-001 peer=10.19.61.11:51034
+[GS 2025-12-15 13:24:58] Session established with DRONE-001 sid=12ffd33a
+[GS 2025-12-15 13:24:58] Pushed rotation package to DRONE-001 sid=12ffd33a
+[GS 2025-12-15 13:24:58] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:24:58] Session removed for DRONE-001
+[GS 2025-12-15 13:25:03] Incoming connection from 10.19.61.11:45214
+[GS 2025-12-15 13:25:03] Handshake from drone=DRONE-001 peer=10.19.61.11:45214
+[GS 2025-12-15 13:25:03] Session established with DRONE-001 sid=ca58d9f9
+[GS 2025-12-15 13:25:03] Pushed rotation package to DRONE-001 sid=ca58d9f9
+[GS 2025-12-15 13:25:03] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:25:03] Session removed for DRONE-001
+[GS 2025-12-15 13:25:08] Incoming connection from 10.19.61.11:45222
+[GS 2025-12-15 13:25:08] Handshake from drone=DRONE-001 peer=10.19.61.11:45222
+[GS 2025-12-15 13:25:08] Session established with DRONE-001 sid=66aa9502
+[GS 2025-12-15 13:25:08] Pushed rotation package to DRONE-001 sid=66aa9502
+[GS 2025-12-15 13:25:08] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:25:08] Session removed for DRONE-001
+[GS 2025-12-15 13:25:13] Incoming connection from 10.19.61.11:58684
+[GS 2025-12-15 13:25:14] Handshake from drone=DRONE-001 peer=10.19.61.11:58684
+[GS 2025-12-15 13:25:14] Session established with DRONE-001 sid=162459e6
+[GS 2025-12-15 13:25:14] Pushed rotation package to DRONE-001 sid=162459e6
+[GS 2025-12-15 13:25:14] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:25:14] Session removed for DRONE-001
+[GS 2025-12-15 13:25:19] Incoming connection from 10.19.61.11:58692
+[GS 2025-12-15 13:25:19] Handshake from drone=DRONE-001 peer=10.19.61.11:58692
+[GS 2025-12-15 13:25:19] Session established with DRONE-001 sid=c66321c9
+[GS 2025-12-15 13:25:19] Pushed rotation package to DRONE-001 sid=c66321c9
+[GS 2025-12-15 13:25:19] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:25:19] Session removed for DRONE-001
+[GS 2025-12-15 13:25:24] Incoming connection from 10.19.61.11:53438
+[GS 2025-12-15 13:25:24] Handshake from drone=DRONE-001 peer=10.19.61.11:53438
+[GS 2025-12-15 13:25:24] Session established with DRONE-001 sid=1f6621e0
+[GS 2025-12-15 13:25:24] Pushed rotation package to DRONE-001 sid=1f6621e0
+[GS 2025-12-15 13:25:24] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:25:24] Session removed for DRONE-001
+[GS 2025-12-15 13:25:29] Incoming connection from 10.19.61.11:53444
+[GS 2025-12-15 13:25:29] Handshake from drone=DRONE-001 peer=10.19.61.11:53444
+[GS 2025-12-15 13:25:29] Session established with DRONE-001 sid=82bc7ae9
+[GS 2025-12-15 13:25:29] Pushed rotation package to DRONE-001 sid=82bc7ae9
+[GS 2025-12-15 13:25:29] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:25:29] Session removed for DRONE-001
+[GS 2025-12-15 13:25:34] Incoming connection from 10.19.61.11:52098
+[GS 2025-12-15 13:25:34] Handshake from drone=DRONE-001 peer=10.19.61.11:52098
+[GS 2025-12-15 13:25:34] Session established with DRONE-001 sid=b72b2143
+[GS 2025-12-15 13:25:34] Pushed rotation package to DRONE-001 sid=b72b2143
+[GS 2025-12-15 13:25:34] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:25:34] Session removed for DRONE-001
+[GS 2025-12-15 13:25:40] Incoming connection from 10.19.61.11:52106
+[GS 2025-12-15 13:25:40] Handshake from drone=DRONE-001 peer=10.19.61.11:52106
+[GS 2025-12-15 13:25:40] Session established with DRONE-001 sid=e36ceb7f
+[GS 2025-12-15 13:25:40] Pushed rotation package to DRONE-001 sid=e36ceb7f
+[GS 2025-12-15 13:25:40] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:25:40] Session removed for DRONE-001
+[GS 2025-12-15 13:25:45] Incoming connection from 10.19.61.11:41078
+[GS 2025-12-15 13:25:45] Handshake from drone=DRONE-001 peer=10.19.61.11:41078
+[GS 2025-12-15 13:25:45] Session established with DRONE-001 sid=34752bac
+[GS 2025-12-15 13:25:45] Pushed rotation package to DRONE-001 sid=34752bac
+[GS 2025-12-15 13:25:45] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:25:45] Session removed for DRONE-001
+[GS 2025-12-15 13:25:50] Incoming connection from 10.19.61.11:41080
+[GS 2025-12-15 13:25:50] Handshake from drone=DRONE-001 peer=10.19.61.11:41080
+[GS 2025-12-15 13:25:50] Session established with DRONE-001 sid=b06dd12e
+[GS 2025-12-15 13:25:50] Pushed rotation package to DRONE-001 sid=b06dd12e
+[GS 2025-12-15 13:25:50] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:25:50] Session removed for DRONE-001
+[GS 2025-12-15 13:25:55] Incoming connection from 10.19.61.11:43612
+[GS 2025-12-15 13:25:55] Handshake from drone=DRONE-001 peer=10.19.61.11:43612
+[GS 2025-12-15 13:25:55] Session established with DRONE-001 sid=11944acb
+[GS 2025-12-15 13:25:55] Pushed rotation package to DRONE-001 sid=11944acb
+[GS 2025-12-15 13:25:55] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:25:55] Session removed for DRONE-001
+[GS 2025-12-15 13:26:01] Incoming connection from 10.19.61.11:43626
+[GS 2025-12-15 13:26:01] Handshake from drone=DRONE-001 peer=10.19.61.11:43626
+[GS 2025-12-15 13:26:01] Session established with DRONE-001 sid=a5d51c5e
+[GS 2025-12-15 13:26:01] Pushed rotation package to DRONE-001 sid=a5d51c5e
+[GS 2025-12-15 13:26:01] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:26:01] Session removed for DRONE-001
+[GS 2025-12-15 13:26:06] Incoming connection from 10.19.61.11:39602
+[GS 2025-12-15 13:26:06] Handshake from drone=DRONE-001 peer=10.19.61.11:39602
+[GS 2025-12-15 13:26:06] Session established with DRONE-001 sid=ef5c25e6
+[GS 2025-12-15 13:26:06] Pushed rotation package to DRONE-001 sid=ef5c25e6
+[GS 2025-12-15 13:26:06] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:26:06] Session removed for DRONE-001
+[GS 2025-12-15 13:26:11] Incoming connection from 10.19.61.11:39616
+[GS 2025-12-15 13:26:11] Handshake from drone=DRONE-001 peer=10.19.61.11:39616
+[GS 2025-12-15 13:26:11] Session established with DRONE-001 sid=b1b8757a
+[GS 2025-12-15 13:26:11] Pushed rotation package to DRONE-001 sid=b1b8757a
+[GS 2025-12-15 13:26:11] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:26:11] Session removed for DRONE-001
+[GS 2025-12-15 13:26:16] Incoming connection from 10.19.61.11:36452
+[GS 2025-12-15 13:26:16] Handshake from drone=DRONE-001 peer=10.19.61.11:36452
+[GS 2025-12-15 13:26:16] Session established with DRONE-001 sid=5f87a838
+[GS 2025-12-15 13:26:16] Pushed rotation package to DRONE-001 sid=5f87a838
+[GS 2025-12-15 13:26:17] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:26:17] Session removed for DRONE-001
+[GS 2025-12-15 13:26:22] Incoming connection from 10.19.61.11:36464
+[GS 2025-12-15 13:26:22] Handshake from drone=DRONE-001 peer=10.19.61.11:36464
+[GS 2025-12-15 13:26:22] Session established with DRONE-001 sid=ee5abd4b
+[GS 2025-12-15 13:26:22] Pushed rotation package to DRONE-001 sid=ee5abd4b
+[GS 2025-12-15 13:26:22] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:26:22] Session removed for DRONE-001
+[GS 2025-12-15 13:26:27] Incoming connection from 10.19.61.11:34206
+[GS 2025-12-15 13:26:27] Handshake from drone=DRONE-001 peer=10.19.61.11:34206
+[GS 2025-12-15 13:26:27] Session established with DRONE-001 sid=36f1f553
+[GS 2025-12-15 13:26:27] Pushed rotation package to DRONE-001 sid=36f1f553
+[GS 2025-12-15 13:26:27] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:26:27] Session removed for DRONE-001
+[GS 2025-12-15 13:26:32] Incoming connection from 10.19.61.11:33304
+[GS 2025-12-15 13:26:32] Handshake from drone=DRONE-001 peer=10.19.61.11:33304
+[GS 2025-12-15 13:26:32] Session established with DRONE-001 sid=d3625c3e
+[GS 2025-12-15 13:26:32] Pushed rotation package to DRONE-001 sid=d3625c3e
+[GS 2025-12-15 13:26:32] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:26:32] Session removed for DRONE-001
+[GS 2025-12-15 13:26:37] Incoming connection from 10.19.61.11:33310
+[GS 2025-12-15 13:26:37] Handshake from drone=DRONE-001 peer=10.19.61.11:33310
+[GS 2025-12-15 13:26:37] Session established with DRONE-001 sid=c229c62e
+[GS 2025-12-15 13:26:37] Pushed rotation package to DRONE-001 sid=c229c62e
+[GS 2025-12-15 13:26:37] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:26:37] Session removed for DRONE-001
+[GS 2025-12-15 13:26:42] Incoming connection from 10.19.61.11:52784
+[GS 2025-12-15 13:26:42] Handshake from drone=DRONE-001 peer=10.19.61.11:52784
+[GS 2025-12-15 13:26:42] Session established with DRONE-001 sid=3156a4bc
+[GS 2025-12-15 13:26:42] Pushed rotation package to DRONE-001 sid=3156a4bc
+[GS 2025-12-15 13:26:43] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:26:43] Session removed for DRONE-001
+[GS 2025-12-15 13:26:48] Incoming connection from 10.19.61.11:52796
+[GS 2025-12-15 13:26:48] Handshake from drone=DRONE-001 peer=10.19.61.11:52796
+[GS 2025-12-15 13:26:48] Session established with DRONE-001 sid=b3ef41d6
+[GS 2025-12-15 13:26:48] Pushed rotation package to DRONE-001 sid=b3ef41d6
+[GS 2025-12-15 13:26:48] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:26:48] Session removed for DRONE-001
+[GS 2025-12-15 13:26:55] Incoming connection from 10.19.61.11:38952
+[GS 2025-12-15 13:26:55] Handshake from drone=DRONE-001 peer=10.19.61.11:38952
+[GS 2025-12-15 13:26:55] Session established with DRONE-001 sid=14b51151
+[GS 2025-12-15 13:26:55] Pushed rotation package to DRONE-001 sid=14b51151
+[GS 2025-12-15 13:26:55] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:26:55] Session removed for DRONE-001
+[GS 2025-12-15 13:27:00] Incoming connection from 10.19.61.11:38954
+[GS 2025-12-15 13:27:00] Handshake from drone=DRONE-001 peer=10.19.61.11:38954
+[GS 2025-12-15 13:27:00] Session established with DRONE-001 sid=9b2c06c8
+[GS 2025-12-15 13:27:00] Pushed rotation package to DRONE-001 sid=9b2c06c8
+[GS 2025-12-15 13:27:00] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:27:00] Session removed for DRONE-001
+[GS 2025-12-15 13:27:06] Incoming connection from 10.19.61.11:36966
+[GS 2025-12-15 13:27:06] Handshake from drone=DRONE-001 peer=10.19.61.11:36966
+[GS 2025-12-15 13:27:06] Session established with DRONE-001 sid=c923ed9f
+[GS 2025-12-15 13:27:06] Pushed rotation package to DRONE-001 sid=c923ed9f
+[GS 2025-12-15 13:27:06] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:27:06] Session removed for DRONE-001
+[GS 2025-12-15 13:27:10] Server shutting down by operator
+[GS 2025-12-15 13:27:10] Shutting down
+[GS 2025-12-15 13:27:10] Exiting
+[GS 2025-12-15 13:27:34] liboqs binding does NOT support importing KEM private keys. Backing up & generating new in-memory KEM pair.
+[GS 2025-12-15 13:27:34] Backed up old KEM keys and generated new in-memory KEM pair (public changed)
+[GS 2025-12-15 13:27:34] liboqs binding does NOT support importing Signature private keys. Backing up & generating new in-memory signature keypair.
+[GS 2025-12-15 13:27:34] Backed up old Signature keys and generated new in-memory signature pair (public changed)
+[GS 2025-12-15 13:27:34] GS listening on 0.0.0.0:5005
+[GS 2025-12-15 13:27:34] Accept loop started
+[GS 2025-12-15 13:27:36] Incoming connection from 10.19.61.11:39654
+[GS 2025-12-15 13:27:36] Handshake from drone=DRONE-001 peer=10.19.61.11:39654
+[GS 2025-12-15 13:27:36] Session established with DRONE-001 sid=07fe3d93
+[GS 2025-12-15 13:27:36] Pushed rotation package to DRONE-001 sid=07fe3d93
+[GS 2025-12-15 13:27:36] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:27:36] Session removed for DRONE-001
+[GS 2025-12-15 13:27:41] Incoming connection from 10.19.61.11:39660
+[GS 2025-12-15 13:27:41] Handshake from drone=DRONE-001 peer=10.19.61.11:39660
+[GS 2025-12-15 13:27:41] Session established with DRONE-001 sid=8b3c5628
+[GS 2025-12-15 13:27:41] Pushed rotation package to DRONE-001 sid=8b3c5628
+[GS 2025-12-15 13:27:41] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:27:41] Session removed for DRONE-001
+[GS 2025-12-15 13:27:46] Incoming connection from 10.19.61.11:52686
+[GS 2025-12-15 13:27:47] Handshake from drone=DRONE-001 peer=10.19.61.11:52686
+[GS 2025-12-15 13:27:47] Session established with DRONE-001 sid=bc30f699
+[GS 2025-12-15 13:27:47] Pushed rotation package to DRONE-001 sid=bc30f699
+[GS 2025-12-15 13:27:47] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:27:47] Session removed for DRONE-001
+[GS 2025-12-15 13:27:52] Incoming connection from 10.19.61.11:52698
+[GS 2025-12-15 13:27:52] Handshake from drone=DRONE-001 peer=10.19.61.11:52698
+[GS 2025-12-15 13:27:52] Session established with DRONE-001 sid=a2363ebf
+[GS 2025-12-15 13:27:52] Pushed rotation package to DRONE-001 sid=a2363ebf
+[GS 2025-12-15 13:27:52] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:27:52] Session removed for DRONE-001
+[GS 2025-12-15 13:27:57] Incoming connection from 10.19.61.11:33936
+[GS 2025-12-15 13:27:57] Handshake from drone=DRONE-001 peer=10.19.61.11:33936
+[GS 2025-12-15 13:27:57] Session established with DRONE-001 sid=0512a03b
+[GS 2025-12-15 13:27:57] Pushed rotation package to DRONE-001 sid=0512a03b
+[GS 2025-12-15 13:27:57] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:27:57] Session removed for DRONE-001
+[GS 2025-12-15 13:28:03] Incoming connection from 10.19.61.11:57908
+[GS 2025-12-15 13:28:03] Handshake from drone=DRONE-001 peer=10.19.61.11:57908
+[GS 2025-12-15 13:28:03] Session established with DRONE-001 sid=f6bbe44e
+[GS 2025-12-15 13:28:03] Pushed rotation package to DRONE-001 sid=f6bbe44e
+[GS 2025-12-15 13:54:11] Server shutting down by operator
+[GS 2025-12-15 13:54:11] Shutting down
+[GS 2025-12-15 13:54:11] Exiting
+[GS 2025-12-15 13:54:17] liboqs binding does NOT support importing KEM private keys. Backing up & generating new in-memory KEM pair.
+[GS 2025-12-15 13:54:17] Backed up old KEM keys and generated new in-memory KEM pair (public changed)
+[GS 2025-12-15 13:54:17] liboqs binding does NOT support importing Signature private keys. Backing up & generating new in-memory signature keypair.
+[GS 2025-12-15 13:54:17] Backed up old Signature keys and generated new in-memory signature pair (public changed)
+[GS 2025-12-15 13:54:17] GS listening on 0.0.0.0:5005
+[GS 2025-12-15 13:54:17] Accept loop started
+[GS 2025-12-15 13:59:28] Incoming connection from 10.19.61.11:52452
+[GS 2025-12-15 13:59:28] Handshake from drone=DRONE-001 peer=10.19.61.11:52452
+[GS 2025-12-15 13:59:28] Session established with DRONE-001 sid=a5a3ea79
+[GS 2025-12-15 13:59:28] Pushed rotation package to DRONE-001 sid=a5a3ea79
+[GS 2025-12-15 13:59:28] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:59:28] Session removed for DRONE-001
+[GS 2025-12-15 13:59:33] Incoming connection from 10.19.61.11:51658
+[GS 2025-12-15 13:59:33] Handshake from drone=DRONE-001 peer=10.19.61.11:51658
+[GS 2025-12-15 13:59:33] Session established with DRONE-001 sid=342d23df
+[GS 2025-12-15 13:59:33] Pushed rotation package to DRONE-001 sid=342d23df
+[GS 2025-12-15 13:59:33] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:59:33] Session removed for DRONE-001
+[GS 2025-12-15 13:59:38] Incoming connection from 10.19.61.11:51660
+[GS 2025-12-15 13:59:38] Handshake from drone=DRONE-001 peer=10.19.61.11:51660
+[GS 2025-12-15 13:59:38] Session established with DRONE-001 sid=5edee43b
+[GS 2025-12-15 13:59:38] Pushed rotation package to DRONE-001 sid=5edee43b
+[GS 2025-12-15 13:59:38] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:59:38] Session removed for DRONE-001
+[GS 2025-12-15 13:59:44] Incoming connection from 10.19.61.11:35558
+[GS 2025-12-15 13:59:44] Handshake from drone=DRONE-001 peer=10.19.61.11:35558
+[GS 2025-12-15 13:59:44] Session established with DRONE-001 sid=7168a14d
+[GS 2025-12-15 13:59:44] Pushed rotation package to DRONE-001 sid=7168a14d
+[GS 2025-12-15 13:59:44] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:59:44] Session removed for DRONE-001
+[GS 2025-12-15 13:59:49] Incoming connection from 10.19.61.11:35564
+[GS 2025-12-15 13:59:49] Handshake from drone=DRONE-001 peer=10.19.61.11:35564
+[GS 2025-12-15 13:59:49] Session established with DRONE-001 sid=ab1ac54d
+[GS 2025-12-15 13:59:49] Pushed rotation package to DRONE-001 sid=ab1ac54d
+[GS 2025-12-15 13:59:50] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:59:50] Session removed for DRONE-001
+[GS 2025-12-15 13:59:54] Incoming connection from 10.19.61.11:33026
+[GS 2025-12-15 13:59:55] Handshake from drone=DRONE-001 peer=10.19.61.11:33026
+[GS 2025-12-15 13:59:55] Session established with DRONE-001 sid=a403b90b
+[GS 2025-12-15 13:59:55] Pushed rotation package to DRONE-001 sid=a403b90b
+[GS 2025-12-15 13:59:55] Connection closed by drone DRONE-001
+[GS 2025-12-15 13:59:55] Session removed for DRONE-001
+[GS 2025-12-15 14:00:03] Incoming connection from 10.19.61.11:33038
+[GS 2025-12-15 14:00:03] Handshake from drone=DRONE-001 peer=10.19.61.11:33038
+[GS 2025-12-15 14:00:03] Session established with DRONE-001 sid=9b53750e
+[GS 2025-12-15 14:00:03] Pushed rotation package to DRONE-001 sid=9b53750e
+[GS 2025-12-15 14:00:03] Connection closed by drone DRONE-001
+[GS 2025-12-15 14:00:03] Session removed for DRONE-001
+[GS 2025-12-15 14:00:09] Incoming connection from 10.19.61.11:45248
+[GS 2025-12-15 14:00:09] Handshake from drone=DRONE-001 peer=10.19.61.11:45248
+[GS 2025-12-15 14:00:09] Session established with DRONE-001 sid=863ebe20
+[GS 2025-12-15 14:00:09] Pushed rotation package to DRONE-001 sid=863ebe20
+[GS 2025-12-15 14:00:09] Connection closed by drone DRONE-001
+[GS 2025-12-15 14:00:09] Session removed for DRONE-001
+[GS 2025-12-15 14:00:14] Incoming connection from 10.19.61.11:59498
+[GS 2025-12-15 14:00:14] Handshake from drone=DRONE-001 peer=10.19.61.11:59498
+[GS 2025-12-15 14:00:14] Session established with DRONE-001 sid=c9c5c74c
+[GS 2025-12-15 14:00:14] Pushed rotation package to DRONE-001 sid=c9c5c74c
+[GS 2025-12-15 14:00:14] Connection closed by drone DRONE-001
+[GS 2025-12-15 14:00:14] Session removed for DRONE-001
+[GS 2025-12-15 14:00:20] Incoming connection from 10.19.61.11:59510
+[GS 2025-12-15 14:00:20] Handshake from drone=DRONE-001 peer=10.19.61.11:59510
+[GS 2025-12-15 14:00:20] Session established with DRONE-001 sid=ba765606
+[GS 2025-12-15 14:00:20] Pushed rotation package to DRONE-001 sid=ba765606
+[GS 2025-12-15 14:00:20] Connection closed by drone DRONE-001
+[GS 2025-12-15 14:00:20] Session removed for DRONE-001
+[GS 2025-12-15 14:00:25] Incoming connection from 10.19.61.11:50908
+[GS 2025-12-15 14:00:25] Handshake from drone=DRONE-001 peer=10.19.61.11:50908
+[GS 2025-12-15 14:00:25] Session established with DRONE-001 sid=6dae6167
+[GS 2025-12-15 14:00:25] Pushed rotation package to DRONE-001 sid=6dae6167
+[GS 2025-12-15 14:00:25] Connection closed by drone DRONE-001
+[GS 2025-12-15 14:00:25] Session removed for DRONE-001
+[GS 2025-12-15 14:00:30] Incoming connection from 10.19.61.11:50916
+[GS 2025-12-15 14:00:30] Handshake from drone=DRONE-001 peer=10.19.61.11:50916
+[GS 2025-12-15 14:00:30] Session established with DRONE-001 sid=4ff6b2a3
+[GS 2025-12-15 14:00:30] Pushed rotation package to DRONE-001 sid=4ff6b2a3
+[GS 2025-12-15 14:00:30] Connection closed by drone DRONE-001
+[GS 2025-12-15 14:00:30] Session removed for DRONE-001
+[GS 2025-12-15 14:00:35] Incoming connection from 10.19.61.11:46098
+[GS 2025-12-15 14:00:35] Handshake from drone=DRONE-001 peer=10.19.61.11:46098
+[GS 2025-12-15 14:00:35] Session established with DRONE-001 sid=4e79159a
+[GS 2025-12-15 14:00:35] Pushed rotation package to DRONE-001 sid=4e79159a
+[GS 2025-12-15 14:00:35] Connection closed by drone DRONE-001
+[GS 2025-12-15 14:00:35] Session removed for DRONE-001
+[GS 2025-12-15 14:00:40] Incoming connection from 10.19.61.11:46114
+[GS 2025-12-15 14:00:40] Handshake from drone=DRONE-001 peer=10.19.61.11:46114
+[GS 2025-12-15 14:00:40] Session established with DRONE-001 sid=cfd3a748
+[GS 2025-12-15 14:00:40] Pushed rotation package to DRONE-001 sid=cfd3a748
+[GS 2025-12-15 14:00:40] Connection closed by drone DRONE-001
+[GS 2025-12-15 14:00:40] Session removed for DRONE-001
+[GS 2025-12-15 14:00:45] Incoming connection from 10.19.61.11:33156
+[GS 2025-12-15 14:00:45] Handshake from drone=DRONE-001 peer=10.19.61.11:33156
+[GS 2025-12-15 14:00:45] Session established with DRONE-001 sid=59446163
+[GS 2025-12-15 14:00:45] Pushed rotation package to DRONE-001 sid=59446163
+[GS 2025-12-15 14:00:45] Connection closed by drone DRONE-001
+[GS 2025-12-15 14:00:45] Session removed for DRONE-001
+[GS 2025-12-15 14:00:50] Incoming connection from 10.19.61.11:33166
+[GS 2025-12-15 14:00:50] Handshake from drone=DRONE-001 peer=10.19.61.11:33166
+[GS 2025-12-15 14:00:50] Session established with DRONE-001 sid=3d786579
+[GS 2025-12-15 14:00:50] Pushed rotation package to DRONE-001 sid=3d786579
+[GS 2025-12-15 14:00:51] Connection closed by drone DRONE-001
+[GS 2025-12-15 14:00:51] Session removed for DRONE-001
+[GS 2025-12-15 14:00:57] Incoming connection from 10.19.61.11:43458
+[GS 2025-12-15 14:00:57] Handshake from drone=DRONE-001 peer=10.19.61.11:43458
+[GS 2025-12-15 14:00:57] Session established with DRONE-001 sid=9eed1fbb
+[GS 2025-12-15 14:00:57] Pushed rotation package to DRONE-001 sid=9eed1fbb
+[GS 2025-12-15 14:00:57] Connection closed by drone DRONE-001
+[GS 2025-12-15 14:00:57] Session removed for DRONE-001
+[GS 2025-12-15 14:01:10] Incoming connection from 10.19.61.11:46992
+[GS 2025-12-15 14:01:11] Handshake from drone=DRONE-001 peer=10.19.61.11:46992
+[GS 2025-12-15 14:01:11] Session established with DRONE-001 sid=2a5c12c6
+[GS 2025-12-15 14:01:11] Pushed rotation package to DRONE-001 sid=2a5c12c6
