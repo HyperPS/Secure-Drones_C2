@@ -185,7 +185,13 @@ python3 drone.py
 [DRONE] Accepted CMD seq=1: ARM
 [DRONE] Accepted CMD seq=2: FLY
 ```
+```
+GS> send DRONE-001 ARM
+GS> send DRONE-001 FLY
+GS> send DRONE-001 LAND
+GS> send DRONE-001 DISARM
 
+```
 ---
 
 ## 🔄 Ground Station Key Rotation
