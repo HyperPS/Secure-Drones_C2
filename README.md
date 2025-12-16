@@ -140,7 +140,13 @@ From the Ground Station:
 scp keys/gs_kem_pub.bin drone@<DRONE_IP>:~/Desktop/drone/keys/
 scp keys/gs_sig_pub.bin drone@<DRONE_IP>:~/Desktop/drone/keys/
 ```
+```
+export ROLE=DRONE
+export DRONE_ID=DRONE-001
+export GS_IP=<GROUND_STATION_IP>
 
+python3 drone.py
+```
 Fix permissions on the drone:
 
 ```bash
