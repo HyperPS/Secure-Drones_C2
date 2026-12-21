@@ -3,7 +3,24 @@
 The **Post-Quantum Secure Command & Control (C2) framework** for drones using **liboqs**, **Kyber (KEM)**, **ML-DSA**, and **AES-256-GCM**.
 
 This project demonstrates a **post-quantum secure transport layer** between a **Ground Station (GS)** and a **Raspberry Pi–based drone**.
-### It is still a prototype, and testing showed replay and key rotation flaws that need fixing.
+
+Research prototype only. Do not use it on a real drone or any untrusted network. I am not actively working on this project (as of December 2026). Fixes are welcome as pull requests.
+
+Issues 1–4 were reproduced on localhost. The rest come from code review.
+
+#	Severity	Issue	Suggested fix
+1	Critical	A handshake with a bad signature makes the ground station rotate its keys, so an unauthenticated sender who knows a drone ID can lock out every drone.	Reject and rate-limit. Never   
+  rotate keys on unauthenticated input.
+2	Critical	A replayed handshake reuses the AES-GCM key and nonce.	Sign a fresh ground station challenge and mix it into HKDF.
+3	High	A drone cannot reconnect after its first session, because sequence numbers restart at 0 on the ground station but not on the drone.	Keep sequence numbers per session.
+4	High	A ground station restart or key rotation strands provisioned drones.	Reload keys with secret_key=. Deliver new public keys under the old key before switching.
+5	High	No forward secrecy: every session is encapsulated to the same long-term Kyber key.	Ephemeral hybrid key exchange (X25519 + ML-KEM).
+6	Safety	LAND and FLY are not implemented. Only ARM, DISARM and TAKEOFF reach the flight controller.	Implement an explicit command allowlist with limits.
+7	Medium	Private keys and their backups are stored unencrypted.	Restrict permissions, encrypt at rest or use hardware key storage.
+8	Medium	SESSION_TIMEOUT is not enforced and there is no timestamp window.	Expire sessions and rekey.
+9	Medium	revoke does not close the drone's live session.	Close the session on revoke.
+
+drone.py does not send telemetry yet. The paper draft and slides describe features that the code does not implement.
 ---
 
 ## ✨ Key Features
