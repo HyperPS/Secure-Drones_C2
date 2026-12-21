@@ -3,7 +3,7 @@
 The **Post-Quantum Secure Command & Control (C2) framework** for drones using **liboqs**, **Kyber (KEM)**, **ML-DSA**, and **AES-256-GCM**.
 
 This project demonstrates a **post-quantum secure transport layer** between a **Ground Station (GS)** and a **Raspberry Pi–based drone**.
-
+### It is still a prototype, and testing showed replay and key rotation flaws that need fixing.
 ---
 
 ## ✨ Key Features
